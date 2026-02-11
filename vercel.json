@@ -1,5 +1,5 @@
 {
     "rewrites": [
-        {"source": "/(.*)", "destination": "../1_LEVEL/level1.html"}
+        {"source": "/(.*)", "destination": "/1_LEVEL/level1.html"}
     ]
 }
